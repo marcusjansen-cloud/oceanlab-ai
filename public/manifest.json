@@ -1,0 +1,16 @@
+{
+  "name": "OceanLab AI",
+  "short_name": "OceanLab",
+  "description": "Ecossistema de Pesquisa em Oceanografia e Poças de Maré",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0891b2",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2933/2933939.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
